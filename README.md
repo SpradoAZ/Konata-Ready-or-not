@@ -26,14 +26,16 @@ The installer messages are in Spanish. If Windows or your antivirus shows a warn
 
 1. In Steam, right-click Ready or Not and choose **Manage > Browse local files**. Then open `ReadyOrNot\Content\Paks`.
 2. Copy both `.pak` files from the `Modelo` ("Model") folder into `Paks`.
-3. Copy the `.pak` file from the `Voz` ("Voice") folder into `Paks`.
+3. Copy every `.pak` file from the `Voz` ("Voice") folder into `Paks`.
 4. Do not rename the files. If Windows asks to replace a file with the same name, accept: the mods share the same base and voice.
 
 ## Select Konata in the game
 
 1. Open the **Customization** menu.
 2. Under **Character**, choose the one you installed: Judge, Alabama or Atlas.
-3. Under **Voice**, choose **Judge**. Konata's voice uses that slot for all three characters.
+3. Under **Voice**, choose the matching voice: **Judge** for Judge, **Alabama (Konata)** for Alabama or **Atlas (Konata)** for Atlas.
+
+The game has no Alabama voice in this menu, so **Alabama (Konata)** takes the place of **Hillerman** while the mod is installed.
 
 Subtitles are not changed. They keep the original meaning of each line in your game language.
 
@@ -57,14 +59,16 @@ To do it by hand, delete the files in `Paks` whose names start with `pakchunk99-
 | `pakchunk99-KonataJudge_38_P.pak` | Applies Konata to Judge |
 | `pakchunk99-KonataAlabama_39_P.pak` | Applies Konata to Alabama |
 | `pakchunk99-KonataAtlas_38_P.pak` | Applies Konata to Atlas |
-| `pakchunk99-KonataVoces_02_P.pak` | Voice pack, in the Judge voice slot |
+| `pakchunk99-KonataVoces_02_P.pak` | Voice pack, shared by all three characters |
+| `pakchunk99-KonataVozAlabama_01_P.pak` | Adds the Alabama (Konata) voice option, replacing Hillerman |
+| `pakchunk99-KonataVozAtlas_01_P.pak` | Turns the Atlas voice option into Atlas (Konata) |
 
 ## Troubleshooting
 
 | Problem | What to do |
 |---|---|
 | The original character still appears | Check that both files from `Modelo` are in `Paks`, then restart the game. |
-| Konata appears with a different voice | Choose the Judge voice and check that the voice file is in `Paks`. |
+| Konata appears with a different voice | Choose the voice that matches your character and check that every file from `Voz` is in `Paks`. |
 | Parts are missing or gray | The base file is probably missing. Copy it again. |
 | "No se pudo cambiar un archivo" ("A file could not be changed") | The game is still open. Close it and try again. |
 | The game crashes or won't start after an update | Remove the mod and try without it. A game update can break it. |
@@ -74,5 +78,6 @@ To do it by hand, delete the files in `Paks` whose names start with `pakchunk99-
 
 - Lip movement still follows the original English audio, so it does not match the voice.
 - A few story lines keep Judge's original voice.
+- The **Judge** voice option also sounds like Konata, whichever character you install.
 - With only the Alabama mod installed, Judge may also appear as Konata in some cases.
 - Alabama may also appear as Konata when controlled by the game.
